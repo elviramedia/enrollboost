@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { motion, Reveal, StaggerGroup, StaggerItem } from "@/components/motion";
 import { BOOKING_URL, cn } from "@/lib/utils";
+import { LogoCarousel } from "@/components/sections/logo-carousel";
 import {
   Video, Megaphone, LayoutTemplate, Bot, BarChart3, Compass, Search,
   Landmark, CalendarClock, Users, ShieldCheck, Check, X, Minus, Quote,
@@ -221,6 +222,9 @@ export function HomeLanding() {
           </div>
         </div>
       </section>
+
+      {/* SCHOOL LOGOS */}
+      <LogoCarousel />
 
       {/* PROBLEM */}
       <section className="bg-paper-soft py-24 md:py-32">

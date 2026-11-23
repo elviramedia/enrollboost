@@ -45,3 +45,16 @@ body {
 .ink-gradient {
   background: linear-gradient(120deg, #14213D 0%, #23345c 55%, #2C7BE5 130%);
 }
+
+/* School logo carousel */
+.logo-marquee {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.logo-track { animation: logo-scroll 80s linear infinite; }
+.logo-marquee:hover .logo-track { animation-play-state: paused; }
+@keyframes logo-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .logo-track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
+  .logo-track > [aria-hidden="true"] { display: none; }
+}
