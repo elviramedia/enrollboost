@@ -16,6 +16,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  other: { "facebook-domain-verification": "i6hs45ifzmagdggmk0907en2zdd90z" },
   title: {
     default: "EnrollBoost — School Enrollment Marketing for K-12 Schools",
     template: "%s · EnrollBoost",
