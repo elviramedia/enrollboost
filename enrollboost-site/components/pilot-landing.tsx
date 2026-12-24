@@ -281,7 +281,7 @@ export function PilotLanding() {
 
               <div className="ink-gradient px-8 py-10 text-center text-white md:px-12">
                 <p className="text-xl font-semibold sm:text-2xl">
-                  $5,997 for 90 days, or 3 payments of $1,999
+                  $4,500 for 90 days, or 3 payments of $1,500
                 </p>
                 <p className="mt-2 text-white/70">
                   Plus an ad budget from $20 a day, about $1,800 total. Price is per school site.
