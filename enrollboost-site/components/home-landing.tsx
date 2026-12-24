@@ -112,9 +112,9 @@ const TIERS = [
   },
   {
     name: "90-Day Booked Tours System",
-    price: "$4,500",
+    price: "$5,997",
     unit: "for 90 days",
-    terms: "Or 3 payments of $1,500 · Plus ads from $20/day",
+    terms: "Or 3 payments of $1,999 · Plus ads from $20/day",
     tagline: "We find the families, follow up with every one, and book the tours.",
     highlight: true,
     badge: "10 booked tours guaranteed*",
@@ -128,7 +128,7 @@ const TIERS = [
   },
   {
     name: "Fall 2027 Full-Class Plan",
-    price: "$1,500",
+    price: "$1,997",
     unit: "/mo",
     terms: "12 months · Plus ads from $20/day while they run",
     tagline: "Support from the first inquiry through the first day of school.",
@@ -149,7 +149,7 @@ const FAQS = [
   { q: "How is this different from enrollment software?", a: "Enrollment platforms help you process applications and lotteries. We're upstream of that: we generate the families in the first place, then hand your team warm, ready-to-enroll leads." },
   { q: "How fast can you launch?", a: "Most campaigns are live in under five business days, including your ads, landing page, and follow-up. If you add an on-site video shoot, we schedule it separately." },
   { q: "Do we need staff or tech to run it?", a: "No. We handle the video, ads, funnels, and AI follow-up agents, and give you clear reporting. The point is to take work off your team." },
-  { q: "What does it cost to start?", a: "The 90-Day Booked Tours System is $4,500, or 3 payments of $1,500, plus an ad budget from $20 a day. If you have a list of past inquiries, you can start with a 30-day Lost Inquiry Revival for $1,500 and no ad budget." },
+  { q: "What does it cost to start?", a: "The 90-Day Booked Tours System is $5,997, or 3 payments of $1,999, plus an ad budget from $20 a day. If you have a list of past inquiries, you can start with a 30-day Lost Inquiry Revival for $1,500 and no ad budget." },
   { q: "Do you manage Google Ads too?", a: "Yes. We build and run your Google search campaigns so you show up when parents search for schools. And for eligible nonprofit schools, we also set up the Google Ad Grant — up to $10,000/month in free search advertising." },
 ];
 
