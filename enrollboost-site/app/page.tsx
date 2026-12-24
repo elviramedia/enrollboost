@@ -7,7 +7,7 @@ export default function HomePage() {
       <HomeLanding />
       <BookingCTA
         title="Ready to fill your classrooms?"
-        subtitle="Book your 60-day pilot. One new student can pay for the whole thing — and you'll see exactly what our system does before you scale."
+        subtitle="Book a call and we'll help you choose the right plan and a start date."
       />
     </>
   );

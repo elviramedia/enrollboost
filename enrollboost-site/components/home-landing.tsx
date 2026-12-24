@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 
 const easeOut = [0.16, 1, 0.3, 1] as const;
-const CTA = "Book Your 60-Day Pilot";
+const CTA = "Book a Strategy Call";
 
 const HERO_BADGES = [
   { icon: Film, text: "In-house video team" },
@@ -89,61 +89,57 @@ const TESTIMONIALS = [
 ];
 
 const STEPS = [
-  { n: "1", title: "We film & build", body: "On-site video, ads, and your funnel go live — most campaigns in under five business days." },
+  { n: "1", title: "We build & launch", body: "Your ads, landing page, and follow-up go live — most campaigns in under five business days." },
   { n: "2", title: "Leads flow in", body: "High-intent families land in your CRM, with AI text, email, and voice agents following up instantly." },
-  { n: "3", title: "You enroll", body: "Weekly reports and a Monday call list tell your team exactly who to contact." },
+  { n: "3", title: "You enroll", body: "We book the tours, and a weekly report shows your team who is coming." },
 ];
 
 const TIERS = [
   {
-    name: "CRM Only",
-    monthly: "$497",
-    annual: "$297",
-    tagline: "The software that runs your enrollment — set up for you, run by you.",
+    name: "Lost Inquiry Revival",
+    price: "$1,500",
+    unit: "one time",
+    terms: "30 days · No ad budget needed",
+    tagline: "We reconnect with families who already asked about your school.",
     highlight: false,
-    badge: "Software only",
+    badge: "Quick start",
     features: [
-      "Your own enrollment CRM, built & configured",
-      "Lead-capture landing page & inquiry forms",
-      "Pipeline & contact management",
-      "Email & SMS follow-up templates",
-      "Booking calendar for tours",
-      "Reporting dashboard",
+      "Calls and emails to your past inquiries",
+      "Tours booked on your calendar",
+      "Weekly results report",
+      "Full $1,500 credit if you start the 90-Day System within 30 days of finishing",
     ],
   },
   {
-    name: "Growth",
-    monthly: "$797",
-    annual: "$497",
-    tagline: "The full system that follows up for you.",
+    name: "90-Day Booked Tours System",
+    price: "$4,500",
+    unit: "for 90 days",
+    terms: "Or 3 payments of $1,500 · Plus ads from $20/day",
+    tagline: "We find the families, follow up with every one, and book the tours.",
     highlight: true,
-    badge: "Most popular",
+    badge: "10 booked tours guaranteed*",
     features: [
-      "Everything in CRM Only",
-      "Done-for-you Meta lead ads, targeted to your zones",
-      "Full automation & AI, built and managed",
-      "Instant SMS + AI follow-up agents (text, email & voice)",
-      "Booking calendars so families self-schedule tours",
-      "Email marketing + automated nurture",
-      "Short-form video content",
-      "Weekly reporting dashboard",
+      "Everything in Lost Inquiry Revival",
+      "Meta ads, created and managed for you",
+      "Enrollment landing page",
+      "Our team calls every new lead and texts families who opt in",
+      "10 booked tours in 90 days, or we work with no service fee until you get them*",
     ],
   },
   {
-    name: "Full Service",
-    monthly: "$1,997",
-    annual: "$1,500",
-    tagline: "We run your whole enrollment engine — including the calls.",
+    name: "Fall 2027 Full-Class Plan",
+    price: "$1,500",
+    unit: "/mo",
+    terms: "12 months · Plus ads from $20/day while they run",
+    tagline: "Support from the first inquiry through the first day of school.",
     highlight: false,
-    badge: "Done for you",
+    badge: "Full year",
     features: [
-      "Everything in Growth",
-      "Our team calls your leads for you",
-      "Live appointment setting — we book tours onto your calendar",
-      "On-site video production",
-      "Dedicated enrollment strategist",
-      "Monthly strategy + planning calls",
-      "Priority support",
+      "Everything in the 90-Day System, except the tour guarantee",
+      "Open house campaigns",
+      "Tour no-show follow-up",
+      "Waitlist follow-up",
+      "Summer check-ins with enrolled families",
     ],
   },
 ];
@@ -151,9 +147,9 @@ const TIERS = [
 const FAQS = [
   { q: "Are you an agency or software?", a: "Neither, exactly. We're a done-for-you enrollment growth team. You don't log into a platform or run campaigns — we build and run the whole system, and you get enrolled students and clear reporting." },
   { q: "How is this different from enrollment software?", a: "Enrollment platforms help you process applications and lotteries. We're upstream of that: we generate the families in the first place, then hand your team warm, ready-to-enroll leads." },
-  { q: "How fast can you launch?", a: "Most campaigns are live in under five business days — including the on-site video shoot, ads, funnel, and follow-up automation." },
+  { q: "How fast can you launch?", a: "Most campaigns are live in under five business days, including your ads, landing page, and follow-up. If you add an on-site video shoot, we schedule it separately." },
   { q: "Do we need staff or tech to run it?", a: "No. We handle the video, ads, funnels, and AI follow-up agents, and give you clear reporting. The point is to take work off your team." },
-  { q: "What does it cost to start?", a: "Most schools start with a 60-day pilot ($1,500–$3,000 + about $20/day in ad spend). It's a pilot, not a contract — see the results, then decide to scale." },
+  { q: "What does it cost to start?", a: "The 90-Day Booked Tours System is $4,500, or 3 payments of $1,500, plus an ad budget from $20 a day. If you have a list of past inquiries, you can start with a 30-day Lost Inquiry Revival for $1,500 and no ad budget." },
   { q: "Do you manage Google Ads too?", a: "Yes. We build and run your Google search campaigns so you show up when parents search for schools. And for eligible nonprofit schools, we also set up the Google Ad Grant — up to $10,000/month in free search advertising." },
 ];
 
@@ -428,8 +424,8 @@ export function HomeLanding() {
         <div className="container">
           <Heading
             eyebrow="Pricing"
-            title="Plans that scale with your seats."
-            description="Lock in a lower rate with a 12-month plan, or stay flexible month-to-month. Every plan is fully done-for-you — and most schools begin with a 60-day pilot first."
+            title="Choose how you want to fill your seats."
+            description="Start with the families who already know you, or let us bring in new ones. Our team follows up and books the tours in every plan."
           />
           <div className="mt-14 grid items-start gap-6 lg:grid-cols-3">
             {TIERS.map((tier) => (
@@ -455,14 +451,11 @@ export function HomeLanding() {
                 <h3 className={cn("text-xl font-semibold", tier.highlight ? "text-white" : "text-ink")}>{tier.name}</h3>
                 <div className="mt-3">
                   <div className="flex items-end gap-1">
-                    <span className={cn("text-4xl font-semibold", tier.highlight ? "text-white" : "text-ink")}>{tier.annual}</span>
-                    <span className={tier.highlight ? "pb-1 text-white/50" : "pb-1 text-ink-muted"}>/mo</span>
+                    <span className={cn("text-4xl font-semibold", tier.highlight ? "text-white" : "text-ink")}>{tier.price}</span>
+                    <span className={tier.highlight ? "pb-1 text-white/70" : "pb-1 text-ink-muted"}>{tier.unit}</span>
                   </div>
-                  <p className={cn("mt-1 text-xs font-semibold uppercase tracking-wide", tier.highlight ? "text-accent-soft" : "text-brand-blue")}>
-                    On a 12-month plan
-                  </p>
-                  <p className={cn("mt-2 text-sm", tier.highlight ? "text-white/60" : "text-ink-muted")}>
-                    <span className="line-through opacity-70">{tier.monthly}/mo</span> month-to-month
+                  <p className={cn("mt-2 text-sm font-semibold", tier.highlight ? "text-accent-soft" : "text-brand-blue")}>
+                    {tier.terms}
                   </p>
                 </div>
                 <p className={cn("mt-4 text-sm leading-relaxed", tier.highlight ? "text-white/70" : "text-ink-muted")}>{tier.tagline}</p>
@@ -488,9 +481,10 @@ export function HomeLanding() {
               </div>
             ))}
           </div>
-          <p className="mt-8 text-center text-sm text-ink-muted">
-            Not sure where to start?{" "}
-            <a href="/pilot" className="font-semibold text-brand-blue hover:text-ink">Try a 60-day pilot first →</a>
+          <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-ink-muted">
+            Prices are per school site. Multiple campuses and districts get a custom quote. On-site video is
+            quoted separately. *Guarantee conditions apply.{" "}
+            <a href="/pilot#guarantee" className="font-semibold text-brand-blue hover:text-ink">See how the guarantee works →</a>
           </p>
         </div>
       </section>

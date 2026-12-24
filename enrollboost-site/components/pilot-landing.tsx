@@ -7,7 +7,7 @@ import { BOOKING_URL, cn } from "@/lib/utils";
 import { Check, Quote } from "lucide-react";
 
 const easeOut = [0.16, 1, 0.3, 1] as const;
-const CTA = "Book Your 60-Day Pilot";
+const CTA = "Book a Strategy Call";
 
 const PROBLEMS = [
   {
@@ -37,13 +37,19 @@ const PROBLEMS = [
 ];
 
 const STACK = [
-  "On-site video shoot, filmed personally by our founder",
-  "A high-intent Meta ad campaign targeted to your enrollment zones",
-  "A custom enrollment landing page and lead funnel",
-  "Your own lead CRM so no family slips through the cracks",
-  "Weekly lead reports",
-  'A Monday "who to call first" priority list',
-  'Instant "meeting booked" alerts',
+  "Meta ads, created and managed for you",
+  "An enrollment landing page for your school",
+  "Our team calls every new lead and texts families who opt in",
+  "Calls and emails to your past inquiries",
+  "Tours booked on your calendar",
+  "A weekly results report",
+];
+
+const GUARANTEE_TERMS = [
+  "Offer tour times every week",
+  "Join a 15-minute check-in each week",
+  "Keep the ad budget active at $20 per day or more",
+  "Tell us which families toured, applied, and enrolled",
 ];
 
 const CASES = [
@@ -117,9 +123,9 @@ const TESTIMONIALS = [
 ];
 
 const STEPS = [
-  { n: "1", title: "We film & build", body: "On-site video, ads, and your funnel go live." },
-  { n: "2", title: "Leads flow in", body: "High-intent families land in your CRM with instant alerts." },
-  { n: "3", title: "You enroll", body: "Weekly reports and a call list tell your team exactly who to contact." },
+  { n: "1", title: "We build & launch", body: "Your ads, landing page, and follow-up go live." },
+  { n: "2", title: "We follow up", body: "Our team calls and texts every new lead and books tours on your calendar." },
+  { n: "3", title: "You enroll", body: "You welcome families on campus, and we meet weekly to review results." },
 ];
 
 function Eyebrow({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
@@ -153,7 +159,7 @@ export function PilotLanding() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: easeOut }}
             >
-              <Eyebrow>The 60-Day Enrollment Pilot for K-12 Districts &amp; Charters</Eyebrow>
+              <Eyebrow>K-12 School Enrollment for Districts &amp; Charters</Eyebrow>
             </motion.div>
             <motion.h1
               className="mt-7 text-balance text-4xl font-semibold tracking-tight text-ink sm:text-6xl md:text-[4.25rem] md:leading-[1.05]"
@@ -161,7 +167,7 @@ export function PilotLanding() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: easeOut, delay: 0.08 }}
             >
-              Fill Your Classrooms in 60 Days.
+              10 booked tours in 90 days, guaranteed.*
             </motion.h1>
             <motion.p
               className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-ink-muted sm:text-xl"
@@ -169,9 +175,8 @@ export function PilotLanding() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: easeOut, delay: 0.16 }}
             >
-              A done-for-you enrollment growth system — on-site video, targeted ads, a lead
-              funnel, and weekly reporting, all built and run for you. You approve; we handle
-              the rest.
+              We run the ads, follow up with every new lead, and book families for tours at your
+              school. If we miss 10, we keep working with no service fee until you get there.
             </motion.p>
             <motion.div
               className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
@@ -186,6 +191,12 @@ export function PilotLanding() {
                 See the results
               </Button>
             </motion.div>
+            <p className="mt-6 text-sm text-ink-muted">
+              *Conditions apply.{" "}
+              <a href="#guarantee" className="font-semibold text-brand-blue hover:text-ink">
+                See how the guarantee works
+              </a>
+            </p>
           </div>
         </div>
       </section>
@@ -241,12 +252,12 @@ export function PilotLanding() {
             </Reveal>
             <Reveal delay={0.05}>
               <h2 className="mt-5 text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl md:text-[2.75rem] md:leading-[1.1]">
-                The 60-Day Enrollment Pilot
+                The 90-Day Booked Tours System
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-5 text-pretty text-lg leading-relaxed text-ink-muted">
-                One pilot. Everything done for you. Proof before you scale.
+                We find the families, follow up with every one, and book the tours.
               </p>
             </Reveal>
           </div>
@@ -270,14 +281,27 @@ export function PilotLanding() {
 
               <div className="ink-gradient px-8 py-10 text-center text-white md:px-12">
                 <p className="text-xl font-semibold sm:text-2xl">
-                  $1,500&ndash;$3,000 + about $20/day in ad spend
+                  $4,500 for 90 days, or 3 payments of $1,500
                 </p>
                 <p className="mt-2 text-white/70">
-                  Scoped to your district &mdash; and most make it back with a single new student.
+                  Plus an ad budget from $20 a day, about $1,800 total. Price is per school site.
                 </p>
-                <p className="mx-auto mt-6 max-w-xl rounded-2xl bg-white/10 px-5 py-4 text-sm leading-relaxed text-white/80">
-                  It&apos;s a 60-day pilot, not a contract. See the results, then decide to scale.
-                </p>
+                <div id="guarantee" className="mx-auto mt-8 max-w-xl scroll-mt-28 rounded-2xl bg-white/10 px-6 py-6 text-left text-sm leading-relaxed text-white/80">
+                  <p className="text-base font-semibold text-white">The booked tours guarantee</p>
+                  <p className="mt-2">
+                    Get at least 10 booked tours within 90 days of your ads going live, or we keep
+                    working with no service fee until you do. It applies when your school agrees to:
+                  </p>
+                  <ul className="mt-3 list-disc space-y-1 pl-5">
+                    {GUARANTEE_TERMS.map((term) => (
+                      <li key={term}>{term}</li>
+                    ))}
+                  </ul>
+                  <p className="mt-3">
+                    A booked tour is a confirmed appointment on your calendar. We don&apos;t guarantee
+                    attendance or enrollment. Your school continues to pay for its ads during any extra time.
+                  </p>
+                </div>
                 <div className="mt-8 flex justify-center">
                   <Button href={BOOKING_URL} variant="primary" size="lg" withArrow>
                     {CTA}
@@ -286,6 +310,12 @@ export function PilotLanding() {
               </div>
             </div>
           </Reveal>
+
+          <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-ink-muted">
+            Have a list of past inquiries? Start with a 30-day Lost Inquiry Revival for $1,500, with no
+            ad budget. On-site video is quoted separately.{" "}
+            <a href="/#pricing" className="font-semibold text-brand-blue hover:text-ink">Compare all plans →</a>
+          </p>
         </div>
       </section>
 

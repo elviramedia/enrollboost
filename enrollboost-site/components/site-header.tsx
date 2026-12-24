@@ -13,7 +13,7 @@ const NAV = [
   { label: "Results", href: "/#results" },
   { label: "Pricing", href: "/#pricing" },
   { label: "Compare", href: "/#compare" },
-  { label: "The Pilot", href: "/pilot" },
+  { label: "90-Day System", href: "/pilot" },
 ];
 
 export function SiteHeader() {
@@ -68,7 +68,7 @@ export function SiteHeader() {
 
           <div className="hidden items-center gap-3 lg:flex">
             <Button href={BOOKING_URL} variant="primary" size="md">
-              Book Your 60-Day Pilot
+              Book a Strategy Call
             </Button>
           </div>
 
@@ -95,7 +95,7 @@ export function SiteHeader() {
                 </Link>
               ))}
               <Button href={BOOKING_URL} variant="primary" className="mt-2 w-full">
-                Book Your 60-Day Pilot
+                Book a Strategy Call
               </Button>
             </div>
           </div>

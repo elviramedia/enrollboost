@@ -11,7 +11,7 @@ const COLS = [
       { label: "What We Do", href: "/#what-we-do" },
       { label: "Results", href: "/#results" },
       { label: "Pricing", href: "/#pricing" },
-      { label: "The 60-Day Pilot", href: "/pilot" },
+      { label: "90-Day Booked Tours", href: "/pilot" },
     ],
   },
   {
